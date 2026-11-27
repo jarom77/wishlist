@@ -27,6 +27,7 @@ if ($conn->connect_error) {
     <meta charset="UTF-8">
     <title>Wish List</title>
     <link rel="stylesheet" href="main.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 <body>
     <div class="page-container">

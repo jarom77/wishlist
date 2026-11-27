@@ -205,10 +205,24 @@ label {
 }
 
 /* Responsive Design */
-@media screen and (max-width: 768px) {
+@media only screen and (max-width: 1200px) {
+    .column {
+        width: 48%; /* Full width for each column on smaller screens */
+        margin-bottom: 20px; /* Ensure there's space between stacked columns */
+    }
+}
+
+@media only screen and (max-width: 700px) {
     .column {
         width: 100%; /* Full width for each column on smaller screens */
         margin-bottom: 20px; /* Ensure there's space between stacked columns */
+    }
+}
+
+/* password spacing */
+@media only screen and (max-width: 900px) {
+    #passwd {
+        margin: -25px 0 30px;
     }
 }
 
