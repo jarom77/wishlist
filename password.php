@@ -10,7 +10,6 @@ if (!isset($_SESSION['userid'])) {
 
 // Retrieve and sanitize input
 $inputPassword = isset($_POST['old_password']) ? trim($_POST['old_password']) : '';
-if (strlen($inputPassword) < 10) die('Password is too short!');
 
 $userid = $_SESSION['userid'];
 include 'config.php';
