@@ -25,7 +25,7 @@ function openItemWindow(itemid, recurring) {
     link = '';
     if (itemid) {
         desc = document.getElementById('item'+itemid).children[0].innerHTML;
-        const linkElements = document.getElementById('item'+itemid).getElementsByTagName('a');
+        const linkElements = document.getElementById('item'+itemid).getElementsByClassName('button');
         if (linkElements.length > 0) link = linkElements[0].href;
     }
 
