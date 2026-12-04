@@ -124,12 +124,14 @@ td.link {
 }
 
 td.buttons {
-    width: 140px;
+    max-width: 140px;
+    width: 40%;
     text-align: right;
 }
 
 #column-1 td.buttons {
-    width: 180px;
+    max-width: 180px;
+    width: 50%;
 }
 
 form {
@@ -147,6 +149,7 @@ button, a.button {
     color: #fff;
     border: none;
     padding: 10px;
+    margin: 3px 1px;
     font-size: 1em;
     cursor: pointer;
     border-radius: 5px;
@@ -216,6 +219,13 @@ label {
     .column {
         width: 100%; /* Full width for each column on smaller screens */
         margin-bottom: 20px; /* Ensure there's space between stacked columns */
+    }
+}
+
+/* tiny screens */
+@media only screen and (max-width: 420px) {
+    .page-container {
+        margin: 50px 10px;
     }
 }
 
