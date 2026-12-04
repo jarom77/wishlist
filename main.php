@@ -92,9 +92,13 @@ do {
         $row_classes = '';
         if ($person != NULL && ($userClaimed || $row['claimed'] && !$row['recurring'])) $row_classes .= 'claimed ';
         if ($person == NULL && $row['recurring']) $row_classes .= 'recurring ';
+        $textAttr = "";
+        $textLen = strlen($row['text']);
+        if ($textLen > 45 && !str_contains($row['text'],"</"))
+            $textAttr = ' style="font-size: ' . floor(12*2**((-$textLen+45)/150)+1) . 'pt;"';
         echo "
                     <tr class=\"$row_classes\" id=\"item${row['id']}\">
-                        <td>${row['text']}$userItem</td>
+                        <td$textAttr>${row['text']}$userItem</td>
                         <td class=\"buttons\">";
         if ($row['link']) echo '
                             <a class="button" href="'.$row['link'].'"><img class="icon" src="icon_open.png"></a>';
