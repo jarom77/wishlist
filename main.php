@@ -98,7 +98,7 @@ do {
             $textAttr = ' style="font-size: ' . floor(12*2**((-$textLen+45)/150)+1) . 'pt;"';
         echo "
                     <tr class=\"$row_classes\" id=\"item${row['id']}\">
-                        <td$textAttr>${row['text']}$userItem</td>
+                        <td class=\"item\"$textAttr>${row['text']}$userItem</td>
                         <td class=\"buttons\">";
         if ($row['link']) echo '
                             <a class="button" href="'.$row['link'].'"><img class="icon" src="icon_open.png"></a>';

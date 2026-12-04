@@ -116,7 +116,7 @@ td {
 }
 
 td.item {
-    width: 40%;
+    overflow-wrap: anywhere;
 }
 
 td.link {
